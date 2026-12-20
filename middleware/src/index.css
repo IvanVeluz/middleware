@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/* ---------- dark theme ----------
+   Set by data-mode on <html>. Kept last so it wins over base styles. */
+html[data-mode='dark'], html[data-mode='dark'][data-season] {
+  color-scheme: dark;
+  --paper: #14170f;
+  --surface: #1c2016;
+  --sunken: #252a1d;
+  --ink: #ecefe4;
+  --ink-2: #c0c7b3;
+  --ink-3: #a0a893;
+  --line: #2f3526;
+  --line-strong: #434b37;
+  --brand: #9fd05c;
+  --brand-hover: #b3dd78;
+  --brand-wash: #2a3a1b;
+  --on-brand: #14210a;
+  --ok: #9fd05c;
+  --ok-wash: #243319;
+  --warn: #e3a566;
+  --warn-wash: #3a2b1b;
+  --bad: #f08a80;
+  --bad-wash: #3d2220;
+  --info: #66d1ae;
+  --info-wash: #1a3a30;
+  --tone-1: #2c3d1d; --tone-1-ink: #bfe08a;
+  --tone-2: #44263a; --tone-2-ink: #f2b3d6;
+  --tone-3: #44301f; --tone-3-ink: #f4bd9c;
+  --tone-4: #1d3b31; --tone-4-ink: #8fe0c0;
+  --tone-5: #35264a; --tone-5-ink: #d9b8ee;
+  --lime: #9cca4e;
+  --glow-1: #24331a;
+  --glow-2: #3a2233;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-pop: 0 16px 48px rgba(0, 0, 0, 0.6), 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+body {
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(900px 420px at 12% -6%, var(--glow-1), transparent 65%),
+    radial-gradient(760px 380px at 88% -8%, var(--glow-2), transparent 60%);
+  color: var(--ink);
+}
